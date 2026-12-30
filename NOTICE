@@ -1,0 +1,37 @@
+ProbCombCLT (Lean 4.37.0)
+Copyright (c) 2026 James Kurz (james.kurz@gmail.com, ORCID: 0009-0005-1784-7675)
+
+This library includes modules adapted and ported to Lean 4.37.0 (`module`
+headers, updated Mathlib 4.37.0 APIs, and standalone namespaces) from
+`constantterm/gln` (https://github.com/constantterm/gln, commit 9924a353b),
+licensed under the Apache License, Version 2.0 (see `LICENSE-APACHE-2.0`):
+
+- `ProbCombCLT/Parameters/PowerOfTwo.lean`
+    adapted from `ForMathlib/Circuit/PowerOfTwoBoundCost.lean`
+- `ProbCombCLT/Parameters/BinaryLogarithms.lean`
+    adapted from `AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Parameters/BinaryLogarithms.lean`
+- `ProbCombCLT/Parameters/GrowthScale.lean`
+    adapted from `ForMathlib/Growth/Scale.lean`
+- `ProbCombCLT/Analysis/TensorPowerTrick.lean`
+    adapted from `ForMathlib/Analysis/TensorPowerTrick.lean`
+- `ProbCombCLT/Analysis/SumBounds.lean`
+    adapted from `ForMathlib/Analysis/SumBounds.lean`
+- `ProbCombCLT/Combinatorics/CardBound.lean`
+    adapted from `ForMathlib/Combinatorics/CardBound.lean`
+- `ProbCombCLT/Combinatorics/MethodOfTypes.lean`
+    adapted from `ForMathlib/Entropy/MethodOfTypes.lean`
+- `ProbCombCLT/Discrete/SampleSpace.lean`
+    adapted from `ForMathlib/Probability/SampleSpace.lean`
+- `ProbCombCLT/Discrete/Independent.lean`
+    adapted from `ForMathlib/Probability/Independent.lean`
+- `ProbCombCLT/Discrete/Entropy.lean`
+    adapted from `ForMathlib/Entropy/Basic.lean` and `ForMathlib/Entropy/Bounds.lean`
+- `ProbCombCLT/Discrete/FibreResampling.lean`
+    adapted from `ForMathlib/Probability/FibreResampling.lean`
+- `ProbCombCLT/CLT/FejerKernel.lean`
+    adapted from `ForMathlib/Probability/Edgeworth/Proof/FejerKernel.lean`
+
+All original modules (`ProbCombCLT/Discrete/Balanced.lean`,
+`ProbCombCLT/Discrete/FinsetEntropy.lean`, `ProbCombCLT/CLT/GaoWormaldCLT.lean`,
+`ProbCombCLT/CLT/GaussianTransfer.lean`, `ProbCombCLT.lean`, `Audit.lean`) are
+authored by James Kurz (Independent Researcher) and released under the MIT License.

@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this Lean 4 library, please cite it as below. Original modules and repository infrastructure are licensed under MIT (LICENSE); adapted utility modules ported from constantterm/gln are licensed under Apache-2.0 (see NOTICE and LICENSE-APACHE-2.0)."
+type: software
+title: "ProbCombCLT: A Reusable Lean 4.37.0 Library for Probabilistic Combinatorics, Entropy, and Central Limit Theorems"
+version: "0.1.0"
+date-released: "2026-12-30"
+authors:
+  - family-names: "Kurz"
+    given-names: "James"
+    affiliation: "Independent Researcher"
+    email: "james.kurz@gmail.com"
+    orcid: "https://orcid.org/0009-0005-1784-7675"
+abstract: >-
+  A standalone Lean 4.37.0 library (18 module-headed files, 4,489 lines, 349
+  theorems and lemmas, zero sorry, strictly standard Lean axioms) providing
+  reusable building blocks for formalizing probabilistic combinatorics and
+  central limit theorems over Mathlib. Includes real falling factorials,
+  Stirling-of-the-second-kind expansions, all-orders binomial-Gaussian
+  cancellation, and Gao-Wormald factorial-moment CLT transfers; standard normal
+  CDF and quantile APIs, Gaussian unimodality, Polya uniform convergence, exact
+  fixed-mass concentration width transfer, integer width corollaries, and
+  Slutsky perturbation theorems; Fejer-kernel Esseen smoothing; measure-free
+  finite probability, Shannon entropy, and fibre resampling; and parameter-chain
+  and growth-scale automation.
+keywords:
+  - lean4
+  - mathlib
+  - formal-verification
+  - probabilistic-combinatorics
+  - central-limit-theorem
+  - gao-wormald
+  - shannon-entropy
+  - fejer-kernel
+repository-code: "https://github.com/jameskurz-personal/lean-probcomb-clt"
+license: "MIT"
